@@ -1,6 +1,9 @@
 \# J.A.R.V.I.S. 8.0 — Final Edition
 
-
+![CI](https://github.com/clakshya362-star/JARVIS-8.0/actions/workflows/ci.yml/badge.svg)
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![Platform](https://img.shields.io/badge/Platform-Windows-blue)
+![Version](https://img.shields.io/badge/Version-8.0-orange)
 
 A Python-based personal AI desktop assistant for Windows, inspired by the futuristic assistant from Iron Man.
 
