@@ -27,3 +27,8 @@ htmlcov/
 .pytest_cache/
 .ruff_cache/
 coverage.xml
+
+build/
+dist/
+*.spec
+installer-output/
