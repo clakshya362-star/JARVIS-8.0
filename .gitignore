@@ -1,0 +1,23 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.key
+*.pem
+*.sqlite3*
+*.db
+*.log
+*.zip
+*.mp3
+*.task
+*_backup.py
+*_before_*.py
+*_working.py
+jarvis_v7_final.py
+voice.json
+proactive.json
+memory.json
+
+jarvis - Copy.py

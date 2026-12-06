@@ -1,0 +1,1 @@
+Close JARVIS. Back up jarvis.py. Replace only jarvis.py with the included file. Keep all other modules. Launch as usual. This upgrade uses standard Tkinter. Existing command handlers unchanged. Windows runtime not tested.

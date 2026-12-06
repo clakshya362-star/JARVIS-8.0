@@ -1,0 +1,1 @@
+Close JARVIS. Back up jarvis.py. Replace only jarvis.py. Launch using existing launcher. F11 toggles fullscreen; Esc exits fullscreen. Windows runtime not tested. Voice waveform is simulated, not audio amplitude.
