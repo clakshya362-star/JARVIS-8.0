@@ -1,0 +1,2 @@
+# Architecture
+jarvis.py coordinates Tkinter, speech and background events. jarvis_multiagent routes local AI; jarvis_dev and jarvis_coding handle reviewed project changes; jarvis_documents extracts selected files; jarvis_desktop and jarvis_cad bridge Windows and CAD; jarvis_tools stores memory and tasks; jarvis_proactive schedules tasks; jarvis_multilingual handles speech; jarvis_mobile and jarvis_vision provide opt-in mobile and screen functions. Unit tests do not start the GUI, contact AI or execute generated code.

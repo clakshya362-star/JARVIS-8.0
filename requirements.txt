@@ -1,0 +1,18 @@
+SpeechRecognition
+PyAudio
+pyttsx3
+psutil
+pywin32; sys_platform == 'win32'
+mediapipe
+opencv-contrib-python
+faster-whisper
+edge-tts
+langdetect
+pygame
+mss
+Pillow
+Flask
+PyMuPDF
+python-docx
+python-pptx
+openpyxl

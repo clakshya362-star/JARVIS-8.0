@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m ruff check jarvis.py jarvis_cad.py jarvis_coding.py jarvis_desktop.py jarvis_dev.py jarvis_documents.py jarvis_mobile.py jarvis_multiagent.py jarvis_multilingual.py jarvis_proactive.py jarvis_tools.py jarvis_vision.py tests
+        shell: bash
+      - run: python -m pytest --cov=jarvis_coding --cov=jarvis_multiagent --cov=jarvis_dev --cov=jarvis_documents --cov=jarvis_tools --cov=jarvis_proactive --cov-report=term-missing --cov-report=xml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: coverage
+          path: coverage.xml

@@ -21,3 +21,9 @@ proactive.json
 memory.json
 
 jarvis - Copy.py
+
+.coverage
+htmlcov/
+.pytest_cache/
+.ruff_cache/
+coverage.xml
